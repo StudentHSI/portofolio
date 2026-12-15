@@ -1,0 +1,576 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farhat Syamil — Portofolio Desainer UI/UX</title>
+  <link rel="icon" type="image/png" href="images/favicon-round.png?v=2">
+  <link rel="apple-touch-icon" href="images/favicon-round.png?v=2">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b0b72fdf567190e5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D91B24',
+        'accent-soft': '#FEE2E2',
+        'light-primary': '#B00014',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D91B24',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#1F2937',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F3F4F6',
+        'light-on-secondary-container': '#111827',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#111827',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#F6F7F9',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FB',
+        'light-surface-container': '#F1F3F5',
+        'light-surface-container-high': '#E5E7EB',
+        'light-surface-container-highest': '#D1D5DB',
+        'light-on-surface': '#111827',
+        'light-on-surface-variant': '#5B616E',
+        'light-outline': '#9CA3AF',
+        'light-outline-variant': '#E5E7EB',
+        'light-inverse-surface': '#0B0E14',
+        'light-inverse-on-surface': '#F9FAFB',
+        'light-inverse-primary': '#FF897F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'dark-primary': '#FF897F',
+        'dark-on-primary': '#680008',
+        'dark-primary-container': '#D91B24',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#D1D5DB',
+        'dark-on-secondary': '#111827',
+        'dark-secondary-container': '#1F2937',
+        'dark-on-secondary-container': '#F9FAFB',
+        'dark-background': '#0B0E14',
+        'dark-on-background': '#F9FAFB',
+        'dark-surface': '#0B0E14',
+        'dark-surface-dim': '#07090D',
+        'dark-surface-bright': '#1F2937',
+        'dark-surface-container-lowest': '#07090D',
+        'dark-surface-container-low': '#111827',
+        'dark-surface-container': '#18202C',
+        'dark-surface-container-high': '#1F2937',
+        'dark-surface-container-highest': '#374151',
+        'dark-on-surface': '#F9FAFB',
+        'dark-on-surface-variant': '#9CA3AF',
+        'dark-outline': '#6B7280',
+        'dark-outline-variant': '#374151',
+        'dark-inverse-surface': '#F9FAFB',
+        'dark-inverse-on-surface': '#111827',
+        'dark-inverse-primary': '#B00014',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '72px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'script': ['"Caveat"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'script-accent': ['24px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Header (Floating Centered Navbar) -->
+    <header class="fixed top-4 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] max-w-4xl">
+      <div class="bg-light-surface/95 backdrop-blur-md border border-light-outline-variant rounded-full shadow-lg px-5 lg:px-6 h-16 flex items-center justify-between gap-4">
+        <a href="#home" class="flex items-center gap-3 shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-full pr-2">
+          <div class="w-9 h-9 rounded-full bg-light-surface border border-light-outline-variant flex items-center justify-center overflow-hidden">
+            <img src="images/LogoGw.jpg" data-stitch-original-src="35ec6167a4969d4b===../../uploads/logogw-adda42.jpg">
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md">Farhat Syamil</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant leading-tight" data-design-text-token="body-sm">Portofolio</span>
+          </div>
+        </a>
+
+        <nav id="mainNav" aria-label="Navigasi Utama" class="hidden md:flex items-center gap-1.5">
+          <a href="#home" data-nav-link class="nav-link px-3.5 py-1.5 rounded-full font-label text-label-lg active:scale-95 transition-all duration-state-change bg-light-primary-container text-light-on-primary-container hover:bg-light-primary hover:text-light-on-primary" data-design-text-token="label-lg">Beranda</a>
+          <a href="#about" data-nav-link class="nav-link px-3.5 py-1.5 rounded-full font-label text-label-lg active:bg-light-primary-container active:text-light-on-primary-container active:scale-95 transition-all duration-state-change text-light-on-surface-variant hover:text-light-primary hover:bg-accent-soft" data-design-text-token="label-lg">Tentang</a>
+          <a href="#skills" data-nav-link class="nav-link px-3.5 py-1.5 rounded-full font-label text-label-lg text-light-on-surface-variant hover:text-light-primary hover:bg-accent-soft active:bg-light-primary-container active:text-light-on-primary-container active:scale-95 transition-all duration-state-change" data-design-text-token="label-lg">Keahlian</a>  
+          <a href="#portfolio" data-nav-link class="nav-link px-3.5 py-1.5 rounded-full font-label text-label-lg active:bg-light-primary-container active:text-light-on-primary-container active:scale-95 transition-all duration-state-change text-light-on-surface-variant hover:text-light-primary hover:bg-accent-soft" data-design-text-token="label-lg">Portofolio</a>
+          <a href="#contact" data-nav-link class="nav-link px-3.5 py-1.5 rounded-full font-label text-label-lg text-light-on-surface-variant hover:text-light-primary hover:bg-accent-soft active:bg-light-primary-container active:text-light-on-primary-container active:scale-95 transition-all duration-state-change" data-design-text-token="label-lg">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section id="home" class="bg-light-surface-dim relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 pt-28 pb-14 lg:pt-32 lg:pb-20 grid grid-cols-1 lg:grid-cols-12 items-center gap-12">
+          <!-- Left Copy -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-6">
+            <span class="font-label text-label-md uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-md">HALO, SAYA</span>
+
+            <div class="flex flex-col gap-2">
+              <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                Farhat <span class="text-light-primary-container">Syamil</span>
+              </h1>
+              <p class="font-headline text-display-md-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                Stundet HSI BS Purworejo</p>
+            </div>
+
+            
+
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <!-- COMPONENT: button-primary -->
+              <a href="#portfolio" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Lihat Karya Saya</span>
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Hubungi Saya</span>
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">mail</span>
+              </a>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="flex items-center gap-3 pt-2" aria-label="Tautan Media Sosial">
+              <a href="https://github.com/StudentHSI" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-9 h-9 rounded-full bg-light-surface border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:border-light-primary hover:text-light-primary hover:bg-accent-soft transition-colors duration-state-change">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>
+              </a>
+              <a href="https://t.me/syamil_09" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="w-9 h-9 rounded-full bg-light-surface border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:border-light-primary hover:text-light-primary hover:bg-accent-soft transition-colors duration-state-change">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"></path></svg>
+              </a>
+              <a href="https://instagram.com/farhat_syamil09" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded-full bg-light-surface border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:border-light-primary hover:text-light-primary hover:bg-accent-soft transition-colors duration-state-change">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"></path></svg>
+              </a>
+              <a href="https://wa.me/6282298615610" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-light-surface border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:border-light-primary hover:text-light-primary hover:bg-accent-soft transition-colors duration-state-change">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.141 5.266-1.375c1.469.797 3.125 1.219 4.766 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.328-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .453-.078.703.531.266.625.891 2.188.969 2.344.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.5.125.688-.078.188-.203.797-.938 1.016-1.25.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"></path></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Portrait -->
+          <div class="lg:col-span-6 relative flex items-center justify-center lg:justify-end">
+            <div class="relative w-full max-w-md flex justify-center">
+              <!-- Portrait Image (Cutout without background or box) -->
+              <div class="relative z-10 flex items-end justify-center">
+                <img src="images/PotoGw-cutout.png" alt="Farhat Syamil — Desainer UI/UX" class="w-auto h-96 lg:h-[460px] object-contain object-top" data-stitch-original-src="fa61aabac99851c8===../../images/hero_cutout.png">
+              </div>
+
+              <!-- Handwritten Callout -->
+              <div class="hidden sm:flex flex-col items-start absolute -right-4 top-12 z-20 -rotate-6 bg-light-surface/90 px-3 py-2 rounded-DEFAULT border border-light-outline-variant shadow-sm">
+                <span class="font-script text-script-accent text-light-on-surface leading-tight" data-design-text-token="script-accent">
+                  Merancang<br>Pengalaman<br>Lebih Baik
+                </span>
+                <div class="w-16 h-0.5 bg-light-primary-container rounded-full mt-1"></div>
+              </div>
+            </div>
+
+            <!-- Scroll Down Indicator -->
+            <a href="#about" class="hidden xl:flex flex-col items-center gap-2 ml-6 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+              <div class="w-px h-8 bg-light-outline-variant"></div>
+              <span class="font-label text-body-sm text-center leading-tight" data-design-text-token="body-sm">Gulir<br>Bawah</span>
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_downward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section id="about" class="bg-light-surface py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 items-center gap-12">
+          <!-- Left Photo & Floating Badge -->
+          <div class="lg:col-span-6 relative flex justify-center">
+            <div class="relative w-full max-w-md">
+              <span class="hidden sm:inline-block relative z-20 font-script text-script-accent text-light-on-surface -rotate-12 mb-4 ml-2" data-design-text-token="script-accent">
+                Pemikir Kreatif
+              </span>
+
+              <div class="relative">
+                <div class="absolute -right-4 top-10 bottom-10 w-24 bg-light-primary-container rounded-xl rotate-12"></div>
+                <div class="relative z-10 rounded-xl overflow-hidden border border-light-outline-variant shadow-sm bg-light-surface">
+                  <img src="images/FullPotoGw.jpg" alt="Farhat Syamil" class="w-full h-80 lg:h-96 object-cover object-center" data-stitch-original-src="05d7984f5b861474===../../uploads/fullpotogw-b80009.jpg">
+                </div>
+
+                <!-- Floating Experience Badge -->
+                <div class="relative sm:absolute sm:-left-4 sm:-bottom-4 z-20 mt-4 sm:mt-0 bg-light-surface border border-light-outline-variant rounded-md px-5 py-4 shadow-md flex items-center gap-4">
+                  <div class="w-11 h-11 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">workspace_premium</span>
+                  </div>
+                  <div>
+                    <p class="font-headline text-headline-md text-light-on-surface tabular-nums leading-none" data-design-text-token="headline-md">1+</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant mt-1" data-design-text-token="body-sm">Tahun Pengalaman</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Bio & Stats -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-5">
+            <span class="font-label text-label-md uppercase tracking-widest text-light-primary-container" data-design-text-token="label-md">TENTANG SAYA</span>
+
+            <div>
+              <h2 class="font-headline text-display-md-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Saya Farhat Syamil</h2>
+            </div>
+
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              Saya adalah desainer UI/UX berpengalaman lebih dari 3 tahun dalam menciptakan pengalaman digital modern yang ramah pengguna. Saya senang mengubah masalah kompleks menjadi desain yang sederhana dan elegan untuk menghubungkan pengguna dengan merek.
+            </p>
+
+            <div class="grid grid-cols-3 gap-6 w-full max-w-lg py-3 border-y border-light-outline-variant">
+              <div>
+                <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">1+</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tahun Pengalaman</p>
+              </div>
+              <div>
+                <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">10+</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Proyek Selesai</p>
+              </div>
+              
+            </div>
+
+            <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Mari Bekerja Sama</span>
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- My Skills List Section -->
+      <section id="skills" class="bg-light-surface-dim py-16 lg:py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 items-start gap-10">
+          <div class="lg:col-span-5 flex flex-col items-start gap-4">
+            <span class="font-label text-label-md uppercase tracking-widest text-light-primary-container" data-design-text-token="label-md">KEAHLIAN SAYA</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Daftar Skill &amp; Kemampuan yang Telah Dipelajari
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Teknologi dan bahasa pemrograman yang telah saya pelajari untuk membangun website, antarmuka interaktif, dan aplikasi web.
+            </p>
+            <a href="SkillsExpertise.html" data-component-id="button-outline-accent" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-surface text-light-primary border border-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-accent-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary mt-1">
+              <span data-design-text-token="label-lg">Lihat Rincian Keahlian</span>
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="bg-light-surface border border-light-outline-variant rounded-xl p-6 lg:p-8 shadow-sm">
+              <div class="flex items-center justify-between gap-4 pb-4 mb-4 border-b border-light-outline-variant">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Daftar Kemampuan</h3>
+                <span class="font-label text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Web &amp; Pemrograman</span>
+              </div>
+
+              <!-- Daftar Skill: Tambahkan atau ubah item <li> di bawah ini sesuai skill yang telah dipelajari -->
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <li class="flex items-start gap-3 p-3.5 rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="material-symbols-outlined text-light-primary text-title-md mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">HTML &amp; CSS</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Struktur halaman web &amp; tata letak responsif</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-3 p-3.5 rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="material-symbols-outlined text-light-primary text-title-md mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">JavaScript Dasar</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Interaksi DOM, event, dan logika dasar web</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-3 p-3.5 rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="material-symbols-outlined text-light-primary text-title-md mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">React JS</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Membangun komponen antarmuka web modern</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-3 p-3.5 rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="material-symbols-outlined text-light-primary text-title-md mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Python</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pemrograman dasar, logika, dan backend</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-3 p-3.5 rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="material-symbols-outlined text-light-primary text-title-md mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Django</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Framework web Python untuk sisi server</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-3 p-3.5 rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="material-symbols-outlined text-light-primary text-title-md mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Tailwind CSS &amp; Git</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Styling cepat serta kolaborasi via GitHub</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- My Portfolio / Featured Projects Section -->
+      <section id="portfolio" class="bg-light-surface py-16 lg:py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-10">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-md uppercase tracking-widest text-light-primary-container" data-design-text-token="label-md">PORTOFOLIO SAYA</span>
+              <h2 class="font-headline text-display-md-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Proyek Unggulan</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-xl" data-design-text-token="body-md">
+                Kumpulan karya terbaru yang menampilkan keahlian saya dalam desain UI/UX, desain visual, dan pemecahan masalah kreatif.
+              </p>
+            </div>
+            <a href="ProjectDetail.html?project=tahfidz-diniyyah" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:underline shrink-0" data-design-text-token="label-lg">
+              <span>Lihat Semua Proyek</span>
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- 3 Interactive Project Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <!-- Project 1: Tahfidz & Diniyyah -->
+            <a href="ProjectDetail.html?project=tahfidz-diniyyah" data-project-id="tahfidz-diniyyah" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="project-card group h-full bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="aspect-[4/3] w-full bg-light-surface-container overflow-hidden">
+                <img src="images/tahfidzdinyyah.jfif" alt="Tahfidz &amp; Diniyyah — Hafalan Al-Qur&#39;an &amp; Ilmu Syar&#39;i" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="c2f20bf22bb5c7f5===../../uploads/pototd-5ea9d2.jpg">
+              </div>
+              <div class="p-5 flex-1 flex items-center justify-between gap-3">
+                <div>
+                  <h3 class="font-headline text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-lg">Tahfidz &amp; Diniyyah</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">Hafalan Al-Qur&#39;an &amp; Ilmu Syar&#39;i</p>
+                </div>
+                <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary group-hover:bg-light-primary-container group-hover:text-light-on-primary-container transition-colors duration-state-change shrink-0">
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+
+            <!-- Project 2: IT -->
+            <a href="ProjectDetail.html?project=it" data-project-id="it" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="project-card group h-full bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="aspect-[4/3] w-full bg-light-surface-container overflow-hidden">
+                <img src="images/IT-Picture.jpg" alt="IT — Pengembangan Web &amp; Pemrograman" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="e9539e35a5ce1f1d===../../uploads/it-picture-57c4ac.jpg">
+              </div>
+              <div class="p-5 flex-1 flex items-center justify-between gap-3">
+                <div>
+                  <h3 class="font-headline text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-lg">IT</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">Pengembangan Web &amp; Pemrograman</p>
+                </div>
+                <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary group-hover:bg-light-primary-container group-hover:text-light-on-primary-container transition-colors duration-state-change shrink-0">
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+
+            <!-- Project 3: Bahasa -->
+            <a href="ProjectDetail.html?project=bahasa" data-project-id="bahasa" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="project-card group h-full bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="aspect-[4/3] w-full bg-white overflow-hidden">
+                <img src="images/bahasapoto.jpg" alt="Bahasa — Bahasa Arab (Kelas 10) &amp; Bahasa Inggris (Kelas 11)" class="w-full h-full object-contain p-3 transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="97b36b34f9690bc6===../../uploads/bahasapoto-f16cb6.jpg">
+              </div>
+              <div class="p-5 flex-1 flex items-center justify-between gap-3">
+                <div>
+                  <h3 class="font-headline text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-lg">Bahasa</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">B. Arab (Kelas 10) &amp; B. Inggris (Kelas 11)</p>
+                </div>
+                <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary group-hover:bg-light-primary-container group-hover:text-light-on-primary-container transition-colors duration-state-change shrink-0">
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dark CTA Banner -->
+      <section id="contact" class="bg-light-surface pb-16 lg:pb-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="relative overflow-hidden rounded-xl bg-light-inverse-surface text-light-inverse-on-surface px-8 py-12 lg:px-14 lg:py-14 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+            <div class="absolute -left-24 -bottom-24 w-40 h-40 rounded-full bg-light-primary-container/60 pointer-events-none"></div>
+            <div class="absolute -right-24 -top-24 w-44 h-44 rounded-full bg-light-primary-container/60 pointer-events-none"></div>
+
+            <div class="relative z-10 flex flex-col gap-2 max-w-xl">
+              <span class="font-label text-label-md uppercase tracking-widest text-light-inverse-primary" data-design-text-token="label-md">MARI BERDISKUSI</span>
+              <h2 class="font-headline text-display-md-mobile lg:text-headline-lg text-light-inverse-on-surface" data-design-text-token="headline-lg">Punya Proyek di Pikiran?</h2>
+              <p class="font-body text-body-md text-light-inverse-on-surface" data-design-text-token="body-md">
+                Saya selalu terbuka untuk peluang baru, kolaborasi, dan proyek menarik. Mari ciptakan sesuatu yang luar biasa bersama!
+              </p>
+            </div>
+
+            <a href="mailto:hello@farhatsyamil.design" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="relative z-10 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-inverse-on-surface shrink-0">
+              <span data-design-text-token="label-lg">Hubungi Saya</span>
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 py-8 flex flex-col gap-6">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+          <a href="#home" class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-DEFAULT bg-light-surface border border-light-outline-variant flex items-center justify-center overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBspdyu9ryl6SXEU_C1tgIzbyyeZ-Amjxe61NtdyshlRkWB1gJwQf5IcOrIcbfb5m-LA-38Tdm5LewfgOnDvbDsbZgNOiDmLVygvsWwGi70-5e_fYqhykX0Obfhet6kPncCrh9d-cPbJPL_s5H74EJIYU7z7S4FCDmzavqOnMvQSnwxQR0ERtNfw7_TC2FJXwlgu6i_xzUvL6bJrPxUpIoOY7o9J0vcjrd6nz4DJ6XbPIMrK-y_8jdopTnE" alt="Logo FS" class="w-full h-full object-contain" data-stitch-original-src="35ec6167a4969d4b===../../uploads/logogw-adda42.jpg">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Farhat Syamil</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Portofolio</span>
+            </div>
+          </a>
+
+          <nav aria-label="Navigasi Footer" class="flex flex-wrap items-center justify-center gap-6">
+            <a href="#home" class="font-label text-body-md text-light-on-surface-variant hover:text-light-on-surface transition-colors" data-design-text-token="body-md">Beranda</a>
+            <a href="#about" class="font-label text-body-md text-light-on-surface-variant hover:text-light-on-surface transition-colors" data-design-text-token="body-md">Tentang</a>
+            <a href="#skills" class="font-label text-body-md text-light-on-surface-variant hover:text-light-on-surface transition-colors" data-design-text-token="body-md">Keahlian</a>
+            <a href="#portfolio" class="font-label text-body-md text-light-on-surface-variant hover:text-light-on-surface transition-colors" data-design-text-token="body-md">Portofolio</a>
+            <a href="#contact" class="font-label text-body-md text-light-on-surface-variant hover:text-light-on-surface transition-colors" data-design-text-token="body-md">Kontak</a>
+          </nav>
+
+          <div class="flex items-center gap-3" aria-label="Tautan Media Sosial">
+            <a href="https://github.com/StudentHSI" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-on-surface hover:text-light-primary hover:bg-accent-soft transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>
+            </a>
+            <a href="https://t.me/syamil_09" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-on-surface hover:text-light-primary hover:bg-accent-soft transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"></path></svg>
+            </a>
+            <a href="https://instagram.com/farhat_syamil09" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-on-surface hover:text-light-primary hover:bg-accent-soft transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"></path></svg>
+            </a>
+            <a href="https://wa.me/6282298615610" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-on-surface hover:text-light-primary hover:bg-accent-soft transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.141 5.266-1.375c1.469.797 3.125 1.219 4.766 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.328-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .453-.078.703.531.266.625.891 2.188.969 2.344.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.5.125.688-.078.188-.203.797-.938 1.016-1.25.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="pt-6 border-t border-light-outline-variant flex flex-col sm:flex-row items-center justify-between gap-2">
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">© 2026 Farhat Syamil .</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Student HSI Boarding School Purworejo</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Interactive Feedback Toast -->
+  <div id="toastBanner" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 bg-light-inverse-surface text-light-inverse-on-surface px-5 py-3 rounded-full shadow-lg flex items-center gap-3 hidden">
+    <span class="material-symbols-outlined text-light-inverse-primary text-body-lg" aria-hidden="true">check_circle</span>
+    <span id="toastMessage" class="font-label text-label-md" data-design-text-token="label-md">CV — Farhat_Syamil_UIUX_2025.pdf siap diunduh</span>
+  </div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('toastBanner');
+      const toastMsg = document.getElementById('toastMessage');
+      let toastTimer = null;
+
+      function showToast(message) {
+        if (!toast || !toastMsg) return;
+        toastMsg.textContent = message;
+        toast.classList.remove('hidden');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.add('hidden');
+        }, 3000);
+      }
+
+      const navLinks = document.querySelectorAll('[data-nav-link]');
+      const activeClasses = ['bg-light-primary-container', 'text-light-on-primary-container', 'hover:bg-light-primary', 'hover:text-light-on-primary'];
+      const inactiveClasses = ['text-light-on-surface-variant', 'hover:text-light-primary', 'hover:bg-accent-soft'];
+
+      navLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          navLinks.forEach(function (item) {
+            item.classList.remove.apply(item.classList, activeClasses);
+            item.classList.add.apply(item.classList, inactiveClasses);
+          });
+          link.classList.remove.apply(link.classList, inactiveClasses);
+          link.classList.add.apply(link.classList, activeClasses);
+        });
+      });
+
+      document.querySelectorAll('.project-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          const projectId = card.getAttribute('data-project-id');
+          try {
+            sessionStorage.setItem('selectedProjectId', projectId);
+          } catch (e) {}
+        });
+      });
+
+      const downloadBtn = document.getElementById('downloadCvBtn');
+      if (downloadBtn) {
+        downloadBtn.addEventListener('click', function () {
+          showToast('CV — Farhat_Syamil_UIUX_2025.pdf siap diunduh');
+        });
+      }
+
+    })();
+  </script>
+
+
+</body></html>
